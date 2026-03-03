@@ -1,0 +1,14 @@
+Title: Security Incident Triage and Severity
+Source: NIST CSF
+Topic: breach_response
+SourceURL: https://www.nist.gov/cyberframework
+---
+Consistent triage improves response speed and coordination.
+
+Severity criteria:
+- business impact;
+- scope of affected assets/users;
+- regulatory exposure;
+- confidence of compromise.
+
+Escalate high-severity incidents immediately to incident command.

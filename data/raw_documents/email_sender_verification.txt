@@ -1,0 +1,17 @@
+Title: Email Sender Verification Basics
+Source: CISA Secure Our World
+Topic: phishing
+SourceURL: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+---
+Verifying sender identity is a first-line control against phishing.
+
+Checks to perform:
+1) Compare display name and actual email address.
+2) Validate domain spelling and top-level domain.
+3) Confirm unexpected requests through a second trusted channel.
+4) Treat urgent financial or credential requests as high risk.
+
+Operational guidance:
+- use secure email banners and warning labels for external senders;
+- provide a one-click report-phishing mechanism;
+- include sender-verification drills in awareness training.

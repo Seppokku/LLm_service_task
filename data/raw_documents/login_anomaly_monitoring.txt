@@ -1,0 +1,14 @@
+Title: Login Anomaly Monitoring
+Source: OWASP Authentication Cheat Sheet
+Topic: authentication
+SourceURL: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+---
+Authentication telemetry enables early detection of account abuse.
+
+Monitor:
+- impossible travel events;
+- repeated failures followed by success;
+- login from unusual ASN, geography, or device;
+- abrupt MFA-method changes.
+
+Escalate high-confidence anomalies to SOC with relevant context.

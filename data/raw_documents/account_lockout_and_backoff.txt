@@ -1,0 +1,12 @@
+Title: Account Lockout and Login Backoff Controls
+Source: OWASP Authentication Cheat Sheet
+Topic: authentication
+SourceURL: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+---
+Rate controls are required to resist credential stuffing and brute force.
+
+Recommended controls:
+1) progressive backoff after failed attempts;
+2) temporary lockout for repeated failures;
+3) IP and device reputation checks;
+4) anomaly-based challenge mechanisms for suspicious traffic.

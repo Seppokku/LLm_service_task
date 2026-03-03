@@ -1,0 +1,12 @@
+Title: SIEM Alert Triage Baseline
+Source: NIST CSF
+Topic: security_operations
+SourceURL: https://www.nist.gov/cyberframework
+---
+Alert fatigue is reduced by deterministic triage criteria.
+
+Triage model:
+1) verify signal quality and affected assets;
+2) correlate with identity, endpoint, and network context;
+3) classify severity and assign owner;
+4) document disposition and response timeline.

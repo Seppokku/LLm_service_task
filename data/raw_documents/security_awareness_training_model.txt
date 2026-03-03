@@ -1,0 +1,12 @@
+Title: Security Awareness Training Model
+Source: CISA Awareness Practices
+Topic: security_operations
+SourceURL: https://www.cisa.gov/secure-our-world
+---
+Awareness programs are most effective when continuous and measurable.
+
+Model:
+1) onboarding baseline training;
+2) quarterly micro-learning refreshers;
+3) role-specific modules for finance/admin users;
+4) phishing simulations with remediation coaching.

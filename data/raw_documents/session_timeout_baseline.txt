@@ -1,0 +1,12 @@
+Title: Session Timeout Baseline
+Source: OWASP Authentication Cheat Sheet
+Topic: authentication
+SourceURL: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+---
+Session management must reduce long-lived exposure windows.
+
+Baseline:
+- short idle timeout for privileged sessions;
+- absolute session lifetime caps;
+- forced re-authentication for profile, credential, and payment changes;
+- revoke sessions after password reset or suspected compromise.

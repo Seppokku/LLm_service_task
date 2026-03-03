@@ -1,0 +1,12 @@
+Title: Argon2id Configuration Notes
+Source: OWASP Password Storage Cheat Sheet
+Topic: password_storage
+SourceURL: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+---
+Argon2id is recommended for password hashing where supported.
+
+Implementation notes:
+1) choose memory/time/parallelism settings appropriate for server capacity;
+2) benchmark and tune for defender cost asymmetry;
+3) store parameters with hash metadata for future migration;
+4) test on production-like hardware before rollout.

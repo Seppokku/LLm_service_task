@@ -1,0 +1,12 @@
+Title: Secure File Sharing Controls
+Source: CISA Cyber Guidance
+Topic: security_operations
+SourceURL: https://www.cisa.gov/secure-our-world
+---
+Uncontrolled file sharing increases data leakage risk.
+
+Control baseline:
+1) restrict anonymous links;
+2) enforce expiration and least-privilege access;
+3) block public sharing for sensitive classifications;
+4) log download and external-share events for audit.

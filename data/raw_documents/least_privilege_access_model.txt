@@ -1,0 +1,12 @@
+Title: Least Privilege Access Model
+Source: NIST CSF
+Topic: security_operations
+SourceURL: https://www.nist.gov/cyberframework
+---
+Least privilege limits blast radius during compromise.
+
+Implementation:
+1) role-based entitlements;
+2) just-in-time elevation for admin tasks;
+3) periodic entitlement recertification;
+4) immediate deprovisioning on role exit/change.

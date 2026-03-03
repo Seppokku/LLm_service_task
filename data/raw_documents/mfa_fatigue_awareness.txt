@@ -1,0 +1,12 @@
+Title: MFA Fatigue Attack Awareness
+Source: CISA Secure Our World
+Topic: passwords_mfa
+SourceURL: https://www.cisa.gov/secure-our-world/use-strong-passwords
+---
+MFA fatigue attacks spam users with approval prompts until one is accepted.
+
+Defensive practices:
+1) deny unexpected prompts immediately;
+2) report repeated prompts as potential compromise;
+3) prefer number matching or phishing-resistant MFA;
+4) disable push approvals for high-risk users if needed.

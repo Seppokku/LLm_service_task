@@ -1,0 +1,26 @@
+Title: How to Recognize and Report Phishing
+Source: CISA Secure Our World
+Topic: phishing
+SourceURL: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+---
+Phishing is a social-engineering attack that tries to make users reveal passwords, MFA codes, financial data, or run malicious content.
+
+Common phishing indicators:
+1) Urgency and pressure (for example, "verify your account immediately").
+2) Suspicious sender address or look-alike domain.
+3) Grammar errors or unusual communication style.
+4) Unexpected attachments or links to unknown websites.
+5) Requests for secrets such as passwords or one-time codes.
+
+Recommended employee actions:
+- do not click links or open attachments;
+- verify sender identity and domain;
+- report the message to the security team/SOC;
+- mark the email as phishing in the email client;
+- remove the email after reporting.
+
+If a user already clicked a link or entered credentials:
+- reset password immediately;
+- notify security and IT administrators;
+- isolate and inspect the endpoint if compromise is suspected.
+

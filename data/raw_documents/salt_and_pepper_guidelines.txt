@@ -1,0 +1,12 @@
+Title: Salt and Pepper Guidelines
+Source: OWASP Password Storage Cheat Sheet
+Topic: password_storage
+SourceURL: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+---
+Salt and pepper serve different security goals.
+
+Rules:
+- unique per-user salt is mandatory;
+- optional pepper should be stored separately from hash database;
+- rotate pepper with controlled recovery plan;
+- never use one static salt value for all users.

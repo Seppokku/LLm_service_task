@@ -1,0 +1,12 @@
+Title: GDPR Lawful Basis Overview
+Source: GDPR Article 5 Context
+Topic: privacy
+SourceURL: https://gdpr-info.eu/art-5-gdpr/
+---
+Data processing must have a documented lawful basis.
+
+Operational expectations:
+1) define legal basis per processing activity;
+2) map purposes to systems and data categories;
+3) ensure transparency in privacy notices;
+4) review lawful basis when processing scope changes.

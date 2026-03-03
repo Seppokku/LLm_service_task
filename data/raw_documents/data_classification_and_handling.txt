@@ -1,0 +1,14 @@
+Title: Data Classification and Handling Controls
+Source: NIST CSF
+Topic: privacy
+SourceURL: https://www.nist.gov/cyberframework
+---
+Classification enables proportional protection for sensitive data.
+
+Baseline classes:
+- public;
+- internal;
+- confidential;
+- restricted.
+
+For each class define storage, sharing, retention, and incident-handling requirements.

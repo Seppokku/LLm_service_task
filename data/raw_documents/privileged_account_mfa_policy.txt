@@ -1,0 +1,12 @@
+Title: Privileged Account MFA Policy
+Source: NIST CSF
+Topic: authentication
+SourceURL: https://www.nist.gov/cyberframework
+---
+Privileged identities require stronger controls than standard users.
+
+Policy baseline:
+- mandatory MFA for all admin access;
+- short session lifetime and re-authentication for sensitive actions;
+- strict logging for admin login and command execution;
+- immediate revocation when role changes occur.

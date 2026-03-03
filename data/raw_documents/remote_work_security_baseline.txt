@@ -1,0 +1,12 @@
+Title: Remote Work Security Baseline
+Source: CISA Cyber Guidance
+Topic: security_operations
+SourceURL: https://www.cisa.gov/secure-our-world
+---
+Remote work expands attack surface and requires baseline hardening.
+
+Baseline controls:
+- VPN with MFA;
+- managed endpoint with EDR;
+- secure DNS/web filtering;
+- prohibition of unmanaged devices for sensitive systems.

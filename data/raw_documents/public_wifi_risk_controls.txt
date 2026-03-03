@@ -1,0 +1,12 @@
+Title: Public Wi-Fi Risk Controls
+Source: CISA Cyber Guidance
+Topic: security_operations
+SourceURL: https://www.cisa.gov/secure-our-world
+---
+Public networks increase interception and spoofing risk.
+
+User controls:
+1) avoid sensitive transactions on open networks;
+2) use trusted VPN and HTTPS-only mode;
+3) disable auto-connect and file sharing;
+4) verify hotspot legitimacy before use.

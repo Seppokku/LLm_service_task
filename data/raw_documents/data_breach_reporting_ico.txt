@@ -1,0 +1,23 @@
+Title: Data Breach Reporting and Escalation
+Source: ICO
+Topic: breach_response
+SourceURL: https://ico.org.uk/for-organisations/report-a-breach/
+---
+Organizations should maintain a formal process for breach detection, escalation, and reporting.
+
+Minimum workflow:
+1) Register the incident and classify severity.
+2) Assess whether personal data is affected.
+3) Evaluate risk to data subjects.
+4) Decide whether regulator/data-subject notification is required.
+5) Document facts, timeline, and mitigation actions.
+
+Operational recommendations:
+- predefine incident owners and escalation channels;
+- maintain an incident log and post-incident review process;
+- run regular tabletop and response drills.
+
+Employee guidance:
+- if a breach is suspected, escalate immediately rather than hiding the issue;
+- record all actions and observations in the incident ticket.
+

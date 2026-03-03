@@ -1,0 +1,12 @@
+Title: Communication During Security Incidents
+Source: ICO Breach Reporting Guidance
+Topic: breach_response
+SourceURL: https://ico.org.uk/for-organisations/report-a-breach/
+---
+Clear communication prevents confusion and secondary risk.
+
+Communication principles:
+1) provide factual updates with uncertainty explicitly labeled;
+2) avoid speculative statements;
+3) coordinate external statements through legal/privacy owners;
+4) maintain stakeholder update cadence by severity.

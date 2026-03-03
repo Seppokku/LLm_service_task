@@ -1,0 +1,14 @@
+Title: Regulator and User Notification Decisions
+Source: ICO Breach Reporting Guidance
+Topic: breach_response
+SourceURL: https://ico.org.uk/for-organisations/report-a-breach/
+---
+Notification decisions should be risk-driven and documented.
+
+Decision factors:
+- sensitivity and volume of affected personal data;
+- likelihood of harm to data subjects;
+- timeliness and completeness of incident facts;
+- mitigation already applied.
+
+Maintain clear rationale for notify/not-notify decisions.

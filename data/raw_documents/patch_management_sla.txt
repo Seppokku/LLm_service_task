@@ -1,0 +1,13 @@
+Title: Patch Management SLA Model
+Source: NIST CSF
+Topic: security_operations
+SourceURL: https://www.nist.gov/cyberframework
+---
+Patch SLAs should align with risk and exploitability.
+
+Example policy:
+- critical internet-facing vulnerabilities: 24-72 hours;
+- high severity internal vulnerabilities: up to 7 days;
+- medium severity: scheduled maintenance cycle.
+
+Track exceptions with compensating controls.

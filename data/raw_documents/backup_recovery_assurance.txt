@@ -1,0 +1,12 @@
+Title: Backup and Recovery Assurance
+Source: NIST CSF
+Topic: security_operations
+SourceURL: https://www.nist.gov/cyberframework
+---
+Backups are effective only if recoverability is proven.
+
+Assurance controls:
+- define RPO/RTO targets;
+- run regular restore tests;
+- isolate backup infrastructure from production identity plane;
+- protect backup credentials with MFA and strict role separation.

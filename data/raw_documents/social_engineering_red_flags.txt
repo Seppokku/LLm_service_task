@@ -1,0 +1,14 @@
+Title: Social Engineering Red Flags
+Source: CISA Secure Our World
+Topic: phishing
+SourceURL: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+---
+Social engineering leverages urgency, authority, and curiosity.
+
+Red flags:
+- pressure to bypass process;
+- unusual request from senior stakeholder without context;
+- demand for secrecy;
+- mismatch between request and established responsibilities.
+
+Respond by verifying through trusted channels and documenting the event.

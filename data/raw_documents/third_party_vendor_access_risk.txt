@@ -1,0 +1,12 @@
+Title: Third-Party Vendor Access Risk Controls
+Source: NIST CSF
+Topic: security_operations
+SourceURL: https://www.nist.gov/cyberframework
+---
+Third-party access should be controlled as tightly as internal privileged access.
+
+Controls:
+- contractually defined security expectations;
+- isolated access paths and time-bound credentials;
+- continuous monitoring of vendor sessions;
+- rapid revocation process at engagement end.

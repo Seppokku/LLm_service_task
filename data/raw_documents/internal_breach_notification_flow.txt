@@ -1,0 +1,13 @@
+Title: Internal Breach Notification Flow
+Source: ICO Breach Reporting Guidance
+Topic: breach_response
+SourceURL: https://ico.org.uk/for-organisations/report-a-breach/
+---
+Internal notification flow must be clear and fast.
+
+Flow baseline:
+1) employee reports suspicious event;
+2) SOC/security validates and classifies;
+3) legal/privacy teams assess regulatory obligations;
+4) leadership receives severity-based updates;
+5) post-incident review is scheduled.

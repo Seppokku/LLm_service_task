@@ -1,0 +1,17 @@
+Title: Safe Link Handling in Corporate Communication
+Source: CISA Secure Our World
+Topic: phishing
+SourceURL: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+---
+Unsafe links are a common entry vector for credential theft and malware.
+
+Safe handling controls:
+1) Hover and inspect destination before clicking.
+2) Avoid shortened links from untrusted sources.
+3) Open sensitive portals by typing known URLs directly.
+4) Use browser isolation or safe-link rewriting if available.
+
+User behavior standard:
+- when in doubt, do not click;
+- verify intent with the sender;
+- report suspicious links immediately.

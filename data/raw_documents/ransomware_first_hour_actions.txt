@@ -1,0 +1,12 @@
+Title: Ransomware First-Hour Actions
+Source: CISA Incident Guidance
+Topic: breach_response
+SourceURL: https://www.cisa.gov/report
+---
+The first hour is critical in ransomware response.
+
+Priority actions:
+1) isolate affected systems and disable lateral movement paths;
+2) preserve evidence and avoid premature wiping;
+3) activate incident command and legal notification flow;
+4) validate backup integrity before recovery decisions.

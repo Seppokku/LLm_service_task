@@ -1,0 +1,22 @@
+Title: Principles of Personal Data Processing (GDPR Art. 5)
+Source: GDPR Info
+Topic: privacy
+SourceURL: https://gdpr-info.eu/art-5-gdpr/
+---
+GDPR Article 5 defines the core principles for processing personal data.
+
+Main principles:
+1) Lawfulness, fairness, and transparency.
+2) Purpose limitation.
+3) Data minimization.
+4) Accuracy.
+5) Storage limitation.
+6) Integrity and confidentiality.
+7) Accountability.
+
+Practical implications for organizations:
+- document processing purpose and legal basis;
+- enforce role-based access to personal data;
+- define retention periods and secure deletion;
+- track and review personal-data-related incidents.
+

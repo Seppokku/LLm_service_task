@@ -1,0 +1,11 @@
+Title: Containment, Eradication, and Recovery Sequence
+Source: NIST CSF
+Topic: breach_response
+SourceURL: https://www.nist.gov/cyberframework
+---
+Response should follow a disciplined sequence.
+
+1) Containment: isolate impacted assets and stop spread.
+2) Eradication: remove malicious persistence and root cause.
+3) Recovery: restore operations with validation and monitoring.
+4) Lessons learned: update controls and playbooks.

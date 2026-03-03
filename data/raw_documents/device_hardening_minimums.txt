@@ -1,0 +1,12 @@
+Title: Device Hardening Minimums
+Source: NIST CSF
+Topic: security_operations
+SourceURL: https://www.nist.gov/cyberframework
+---
+Endpoint hardening reduces exploit success and lateral movement.
+
+Minimum standard:
+- timely patching of OS and applications;
+- disk encryption enabled;
+- endpoint firewall and malware protection active;
+- local admin rights restricted.

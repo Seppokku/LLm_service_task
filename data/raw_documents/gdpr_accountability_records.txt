@@ -1,0 +1,12 @@
+Title: GDPR Accountability and Evidence Records
+Source: GDPR Article 5 Context
+Topic: privacy
+SourceURL: https://gdpr-info.eu/art-5-gdpr/
+---
+Accountability means proving compliance through records and controls.
+
+Evidence examples:
+1) records of processing activities;
+2) DPIA artifacts when required;
+3) access-review reports;
+4) incident and breach logs with corrective actions.

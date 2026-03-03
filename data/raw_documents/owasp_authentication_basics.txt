@@ -1,0 +1,22 @@
+Title: Authentication Security Baselines for Web Systems
+Source: OWASP Cheat Sheet Series
+Topic: authentication
+SourceURL: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+---
+This document summarizes secure authentication and account-protection controls.
+
+Key recommendations:
+1) Enforce MFA for sensitive actions and privileged accounts.
+2) Limit failed login attempts (rate limiting).
+3) Add lockout/backoff controls against brute-force attacks.
+4) Use secure password recovery and account reset flows.
+5) Avoid revealing account existence through error messages.
+
+Additional controls:
+- log suspicious login behavior and anomalies;
+- invalidate active sessions after high-risk changes (for example, password reset);
+- use modern protocols over secure transport.
+
+Assistant guidance:
+- for login security questions, prioritize MFA, anti-bruteforce controls, and secure recovery design.
+

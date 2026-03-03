@@ -1,0 +1,12 @@
+Title: GDPR Integrity and Confidentiality Controls
+Source: GDPR Article 5 Context
+Topic: privacy
+SourceURL: https://gdpr-info.eu/art-5-gdpr/
+---
+Integrity and confidentiality require layered technical and organizational safeguards.
+
+Examples:
+- encryption in transit and at rest;
+- role-based access control with least privilege;
+- secure key management;
+- incident logging and rapid containment procedures.

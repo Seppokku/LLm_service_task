@@ -1,0 +1,12 @@
+Title: API Key Hygiene
+Source: OWASP API Security Guidance
+Topic: security_operations
+SourceURL: https://owasp.org/www-project-api-security/
+---
+API keys are sensitive credentials and require lifecycle management.
+
+Practices:
+- never store keys in source code repositories;
+- rotate keys periodically and on suspected exposure;
+- scope keys to least privilege;
+- monitor key usage anomalies and geolocation shifts.

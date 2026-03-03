@@ -1,0 +1,17 @@
+Title: Business Email Compromise (BEC) Basics
+Source: CISA Secure Our World
+Topic: phishing
+SourceURL: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+---
+BEC attacks impersonate executives or vendors to trigger payments or data disclosure.
+
+Baseline defenses:
+1) require out-of-band verification for payment changes;
+2) enforce dual approval for high-value transactions;
+3) train finance teams on impersonation patterns;
+4) monitor mailbox forwarding-rule abuse.
+
+Incident response:
+- quickly freeze suspicious transfers;
+- preserve message headers and logs;
+- escalate to security and finance leadership.

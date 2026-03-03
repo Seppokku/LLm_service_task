@@ -1,0 +1,16 @@
+Title: Attachment Security Hygiene
+Source: CISA Secure Our World
+Topic: phishing
+SourceURL: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+---
+Attachments from unknown or unexpected senders must be treated as untrusted.
+
+Risk indicators:
+- executable content disguised as documents;
+- requests to enable macros or content editing;
+- password-protected archives without prior agreement.
+
+Controls:
+1) scan attachments before opening;
+2) block macro-enabled file types by policy where possible;
+3) use sandbox analysis for suspicious files.

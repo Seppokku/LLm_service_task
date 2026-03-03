@@ -1,0 +1,12 @@
+Title: Evidence Preservation Basics
+Source: ICO Breach Reporting Guidance
+Topic: breach_response
+SourceURL: https://ico.org.uk/for-organisations/report-a-breach/
+---
+Evidence preservation is essential for legal, forensic, and remediation quality.
+
+Minimum practice:
+- preserve logs, headers, timestamps, and impacted records;
+- document chain of custody for critical artifacts;
+- avoid destructive actions before triage completes;
+- capture timeline of all response decisions.

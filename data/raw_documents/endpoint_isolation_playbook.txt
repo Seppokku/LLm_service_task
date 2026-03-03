@@ -1,0 +1,12 @@
+Title: Endpoint Isolation Playbook
+Source: CISA Incident Guidance
+Topic: breach_response
+SourceURL: https://www.cisa.gov/report
+---
+Isolation can stop active spread during endpoint compromise.
+
+Playbook essentials:
+- isolate host from network while preserving telemetry;
+- capture volatile data where feasible;
+- maintain communication with business owner;
+- release isolation only after containment verification.

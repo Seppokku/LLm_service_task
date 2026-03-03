@@ -1,0 +1,12 @@
+Title: GDPR Storage Limitation Controls
+Source: GDPR Article 5 Context
+Topic: privacy
+SourceURL: https://gdpr-info.eu/art-5-gdpr/
+---
+Personal data should not be kept longer than required.
+
+Control set:
+1) retention schedule per data class;
+2) automatic deletion or archival workflows;
+3) legal-hold exception governance;
+4) periodic retention policy audits.

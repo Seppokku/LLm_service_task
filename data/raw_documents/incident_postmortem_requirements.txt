@@ -1,0 +1,12 @@
+Title: Incident Postmortem Requirements
+Source: NIST CSF
+Topic: breach_response
+SourceURL: https://www.nist.gov/cyberframework
+---
+Postmortems convert incidents into control improvements.
+
+Required sections:
+- timeline and impact summary;
+- root cause and contributing factors;
+- detection and response gaps;
+- corrective actions with owners and deadlines.

@@ -1,0 +1,12 @@
+Title: bcrypt Operational Limits and Migration
+Source: OWASP Password Storage Cheat Sheet
+Topic: password_storage
+SourceURL: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+---
+bcrypt remains viable with strong cost factors, but migration strategy matters.
+
+Guidance:
+- use a sufficiently high work factor;
+- avoid truncation pitfalls in implementation;
+- migrate gradually via rehash-on-login;
+- measure authentication latency impact under load.

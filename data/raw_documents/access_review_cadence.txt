@@ -1,0 +1,13 @@
+Title: Access Review Cadence and Scope
+Source: NIST CSF
+Topic: security_operations
+SourceURL: https://www.nist.gov/cyberframework
+---
+Regular access reviews detect stale or excessive permissions.
+
+Cadence baseline:
+- privileged roles: monthly;
+- high-risk systems: quarterly;
+- standard roles: semiannual.
+
+Every review must produce accountable approvals and revocation actions.

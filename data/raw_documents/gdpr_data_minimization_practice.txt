@@ -1,0 +1,12 @@
+Title: GDPR Data Minimization in Practice
+Source: GDPR Article 5 Context
+Topic: privacy
+SourceURL: https://gdpr-info.eu/art-5-gdpr/
+---
+Collect only data necessary for stated purposes.
+
+Practical controls:
+- remove non-essential form fields;
+- avoid broad default data retention;
+- use pseudonymization where feasible;
+- enforce access scopes aligned to business need.
