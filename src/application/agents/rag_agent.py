@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import re
 
-from langchain_core.messages import AIMessage, HumanMessage, SystemMessage, ToolMessage
+from langchain_core.messages import AIMessage, SystemMessage, ToolMessage
 from langchain_core.tools import BaseTool
 
 from src.application.agents.base_agent import BaseAgent
@@ -21,7 +21,7 @@ class RagAgent(BaseAgent):
 
     async def __call__(self, state: GraphState) -> GraphState:
         # Deterministic pre-router for stats-like queries to reduce tool-misrouting.
-        query = self.latest_user_query(state)
+        query = self.extract_last_user_query(state)
         if self._should_force_document_stats(state, query):
             result = AIMessage(
                 content="",
@@ -146,11 +146,4 @@ class RagAgent(BaseAgent):
             return False
         last_message = messages[-1]
         return isinstance(last_message, AIMessage) and bool(last_message.tool_calls)
-
-    @staticmethod
-    def latest_user_query(state: GraphState) -> str:
-        for message in reversed(state.get("messages", [])):
-            if isinstance(message, HumanMessage):
-                return message.content
-        return ""
 

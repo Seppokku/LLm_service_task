@@ -25,6 +25,8 @@ async def test_history_persists_between_store_instances(tmp_path: Path) -> None:
     assert isinstance(messages[1], AIMessage)
     assert messages[0].content == "what is phishing"
     assert messages[1].content == "phishing is social engineering"
+    await first_store.close()
+    await second_store.close()
 
 
 @pytest.mark.asyncio
@@ -44,4 +46,5 @@ async def test_history_is_trimmed_to_max_messages(tmp_path: Path) -> None:
     assert messages[1].content == "q2"
     assert isinstance(messages[2], AIMessage)
     assert messages[2].content == "a2"
+    await store.close()
 

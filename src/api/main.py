@@ -15,7 +15,7 @@ from src.application.graph.workflow import close_graph_resources, get_compiled_g
 from src.application.services.ingestion_service import IngestionService
 from src.application.services.query_normalization_service import QueryNormalizationService
 from src.domain.models import QueryNormalizationOutput
-from src.infrastructure.history.sqlite_history_store import get_history_store
+from src.infrastructure.history.sqlite_history_store import close_history_store, get_history_store
 from src.infrastructure.llm.factory import get_chat_model
 from src.settings.app_settings import settings
 
@@ -36,8 +36,11 @@ async def lifespan(_: FastAPI):
     if settings.AUTO_INGEST:
         loaded = await IngestionService(gateway).ingest()
         logger.info("AUTO_INGEST=true: загружено %s чанков", loaded)
-    yield
-    await close_graph_resources()
+    try:
+        yield
+    finally:
+        await close_graph_resources()
+        await close_history_store()
 
 
 app = FastAPI(

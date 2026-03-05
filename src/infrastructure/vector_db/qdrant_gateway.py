@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-import hashlib
 from typing import Iterable
+from uuid import NAMESPACE_URL, uuid5
 
 from qdrant_client import AsyncQdrantClient
 from qdrant_client.http.models import Distance, PointStruct, VectorParams
@@ -75,9 +75,9 @@ class QdrantGateway:
             await self._client.upsert(collection_name=self._collection, points=points)
 
     @staticmethod
-    def _to_qdrant_point_id(document_id: str) -> int:
-        digest = hashlib.sha1(document_id.encode("utf-8")).hexdigest()[:16]
-        return int(digest, 16)
+    def _to_qdrant_point_id(document_id: str) -> str:
+        # Deterministic UUID avoids short-hash collisions and keeps id stable across re-ingestion.
+        return str(uuid5(NAMESPACE_URL, document_id))
 
     async def search(self, query_vector: list[float], limit: int) -> list[RetrievedDocument]:
         result = await self._client.query_points(
